@@ -18,7 +18,7 @@ test('carousel arrows are white normally and turn blue on hover', async () => {
   let socket
   try {
     await server.listen()
-    chrome = spawn(chromePath, ['--headless=new', '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--no-first-run', '--no-default-browser-check', 'about:blank'], { stdio: 'ignore' })
+    chrome = spawn(chromePath, [...(process.env.DISPLAY ? [] : ['--headless=new']), '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--no-first-run', '--no-default-browser-check', 'about:blank'], { stdio: 'ignore' })
     let port
     for (let attempt = 0; attempt < 100; attempt += 1) {
       try {
@@ -52,7 +52,6 @@ test('carousel arrows are white normally and turn blue on hover', async () => {
       return response.result?.result?.value
     }
     await send('Emulation.setDeviceMetricsOverride', { width: 1920, height: 900, deviceScaleFactor: 1, mobile: false })
-    await send('Emulation.setEmulatedMedia', { features: [{ name: 'hover', value: 'hover' }] })
     await send('Page.navigate', { url: server.resolvedUrls.local[0] })
     for (let attempt = 0; attempt < 100; attempt += 1) {
       if (await evaluate("document.querySelectorAll('.customer-reviews__next').length === 1 && document.fonts.status === 'loaded'")) break

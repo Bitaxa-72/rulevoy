@@ -18,7 +18,7 @@ test('outlined detail and route actions use the Figma translucent-blue hover', a
   let socket
   try {
     await server.listen()
-    chrome = spawn(chromePath, ['--headless=new', '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--no-first-run', '--no-default-browser-check', 'about:blank'], { stdio: 'ignore' })
+    chrome = spawn(chromePath, [...(process.env.DISPLAY ? [] : ['--headless=new']), '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--no-first-run', '--no-default-browser-check', 'about:blank'], { stdio: 'ignore' })
     let port
     for (let attempt = 0; attempt < 100; attempt += 1) {
       try {
@@ -53,7 +53,7 @@ test('outlined detail and route actions use the Figma translucent-blue hover', a
       return response.result?.result?.value
     }
     await send('Emulation.setDeviceMetricsOverride', { width: 1920, height: 900, deviceScaleFactor: 1, mobile: false })
-    await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }, { name: 'hover', value: 'hover' }] })
+    await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }] })
     for (const [page, selectors] of [
       ['index.html', ['.services__more[href]', '.about__more', '.contacts__route--yandex', '.contacts__route--google']],
       ['about.html', ['.about-service__more', '.vacancies__more', '.contacts__route--yandex']]
