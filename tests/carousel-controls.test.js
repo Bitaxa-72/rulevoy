@@ -52,11 +52,13 @@ test('carousel arrows are white normally and turn blue on hover', async () => {
       return response.result?.result?.value
     }
     await send('Emulation.setDeviceMetricsOverride', { width: 1920, height: 900, deviceScaleFactor: 1, mobile: false })
+    await send('Emulation.setEmulatedMedia', { features: [{ name: 'hover', value: 'hover' }] })
     await send('Page.navigate', { url: server.resolvedUrls.local[0] })
     for (let attempt = 0; attempt < 100; attempt += 1) {
       if (await evaluate("document.querySelectorAll('.customer-reviews__next').length === 1 && document.fonts.status === 'loaded'")) break
       await pause(50)
     }
+    assert.equal(await evaluate("matchMedia('(hover: hover)').matches"), true)
     for (const component of ['certificates', 'video-reviews', 'customer-reviews', 'equipment', 'completed-works']) {
       if (component === 'equipment') {
         await send('Page.navigate', { url: `${server.resolvedUrls.local[0]}about.html` })

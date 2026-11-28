@@ -53,7 +53,7 @@ test('outlined detail and route actions use the Figma translucent-blue hover', a
       return response.result?.result?.value
     }
     await send('Emulation.setDeviceMetricsOverride', { width: 1920, height: 900, deviceScaleFactor: 1, mobile: false })
-    await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }] })
+    await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }, { name: 'hover', value: 'hover' }] })
     for (const [page, selectors] of [
       ['index.html', ['.services__more[href]', '.about__more', '.contacts__route--yandex', '.contacts__route--google']],
       ['about.html', ['.about-service__more', '.vacancies__more', '.contacts__route--yandex']]
@@ -63,6 +63,7 @@ test('outlined detail and route actions use the Figma translucent-blue hover', a
         if (await read(`document.readyState === 'complete' && document.fonts.status === 'loaded' && !!document.querySelector(${JSON.stringify(selectors.at(-1))})`)) break
         await pause(50)
       }
+      assert.equal(await read("matchMedia('(hover: hover)').matches"), true)
       for (const selector of selectors) {
         const point = await read(`(() => {
           const element = document.querySelector(${JSON.stringify(selector)})

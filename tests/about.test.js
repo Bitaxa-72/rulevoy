@@ -42,7 +42,7 @@ test('about frame follows desktop and mobile Figma geometry', async () => {
     await server.listen()
     chrome = spawn(chromePath, ['--headless=new', '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--no-first-run', '--no-default-browser-check', 'about:blank'], { stdio: 'ignore' })
     let port
-    for (let attempt = 0; attempt < 100; attempt += 1) {
+    for (let attempt = 0; attempt < 400; attempt += 1) {
       try {
         port = Number((await readFile(join(profile, 'DevToolsActivePort'), 'utf8')).split('\n')[0])
         break
