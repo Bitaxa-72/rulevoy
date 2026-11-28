@@ -1,0 +1,22 @@
+{
+  "name": "rulevoy-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test --test-concurrency=1"
+  },
+  "devDependencies": {
+    "vite": "^8.3.8"
+  },
+  "dependencies": {
+    "@fancyapps/ui": "^6.1.15",
+    "@fontsource/ibm-plex-sans": "^5.3.0",
+    "@fontsource/inter": "^5.2.8",
+    "@fontsource/manrope": "^5.3.0",
+    "swiper": "^14.4.0"
+  }
+}

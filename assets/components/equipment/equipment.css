@@ -1,0 +1,160 @@
+.equipment {
+  position: relative;
+  width: min(1660px, calc(100% - 48px));
+  margin: 120px 0 0 max(24px, calc((100vw - 1660px) / 2));
+}
+
+.equipment__heading {
+  max-width: calc(100% - 130px);
+  margin: 0;
+  font-size: clamp(26px, 1.875vw, 36px);
+  font-weight: 600;
+  line-height: 47px;
+}
+
+.equipment__viewport {
+  margin-top: 40px;
+  overflow: hidden;
+  touch-action: pan-y;
+}
+
+.equipment__track {
+  display: flex;
+}
+
+.equipment__card {
+  position: relative;
+  width: calc((100% - 60px) / 4);
+  flex: none;
+  aspect-ratio: 400 / 364;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.equipment__image {
+  position: absolute;
+  max-width: none;
+}
+
+.equipment__image--alignment {
+  top: -0.33%;
+  left: -11.66%;
+  width: auto;
+  height: 100.33%;
+}
+
+.equipment__image--workshop {
+  top: -0.73%;
+  left: -11.25%;
+  width: auto;
+  height: 100.73%;
+}
+
+.equipment__image--diagnostics {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.equipment__image--service-bays {
+  top: -0.73%;
+  left: -28.67%;
+  width: auto;
+  height: 100.73%;
+}
+
+.equipment__controls {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  gap: 14px;
+}
+
+.equipment__previous,
+.equipment__next {
+  display: grid;
+  width: 47px;
+  height: 47px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid rgba(0, 0, 0, 0.6);
+  border-radius: 8px;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.equipment__arrow {
+  width: 20px;
+  height: 20px;
+  max-width: none;
+  transition: filter var(--hover-transition);
+}
+
+.equipment__arrow--previous {
+  transform: rotate(135deg) scaleY(-1);
+}
+
+.equipment__arrow--next {
+  transform: rotate(45deg);
+}
+
+.equipment__previous:focus-visible,
+.equipment__next:focus-visible {
+  outline: 2px solid #c6e131;
+  outline-offset: 3px;
+}
+
+@media (hover: hover) {
+  .equipment__previous:hover,
+  .equipment__next:hover {
+    border-color: #123b63;
+    background: #123b63;
+  }
+
+  .equipment__previous:hover .equipment__arrow,
+  .equipment__next:hover .equipment__arrow {
+    filter: brightness(0) invert(1);
+  }
+}
+
+@media (max-width: 1200px) {
+  .equipment__card {
+    width: calc((100% - 20px) / 2);
+  }
+}
+
+@media (max-width: 576px) {
+  .equipment {
+    width: calc(100% - 40px);
+    margin-top: 60px;
+    margin-left: 20px;
+  }
+
+  .equipment__heading {
+    max-width: 100%;
+    font-size: 30px;
+    line-height: 39px;
+  }
+
+  .equipment__heading-line {
+    display: block;
+  }
+
+  .equipment__viewport {
+    margin-top: 26px;
+  }
+
+  .equipment__card {
+    width: 100%;
+    height: 364px;
+    aspect-ratio: auto;
+  }
+
+  .equipment__controls {
+    position: static;
+    justify-content: center;
+    margin-top: 18px;
+  }
+}

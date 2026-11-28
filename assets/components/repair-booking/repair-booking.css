@@ -1,0 +1,349 @@
+.repair-booking {
+  position: relative;
+  width: min(1660px, calc(100vw - 48px));
+  height: 462px;
+  margin: 102px 0 0 max(24px, calc((100vw - 1660px) / 2));
+  overflow: hidden;
+  border-radius: 20px;
+  background: #123b63;
+  color: #ffffff;
+}
+
+.repair-booking--service {
+  width: min(1660px, calc(100% - 48px));
+}
+
+.repair-booking__mark {
+  position: absolute;
+  top: -75px;
+  right: -126px;
+  width: 587px;
+  height: 587px;
+  max-width: none;
+  pointer-events: none;
+}
+
+.repair-booking__content {
+  position: relative;
+  padding: 60px 50px 0;
+}
+
+.repair-booking__heading {
+  margin: 0;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 47px;
+  text-transform: uppercase;
+}
+
+.repair-booking__accent {
+  color: #c6e131;
+}
+
+.repair-booking__mobile-break {
+  display: none;
+}
+
+.repair-booking__description {
+  margin: 12px 0 0;
+  font-size: 20px;
+  line-height: 26px;
+}
+
+.repair-booking__form {
+  width: min(1282px, 100%);
+  margin-top: 40px;
+}
+
+.repair-booking__fields {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px 14px;
+}
+
+.repair-booking__field {
+  width: 100%;
+  min-width: 0;
+  height: 57px;
+  padding: 0 25px;
+  border: 0;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #000000;
+  font-size: 16px;
+  line-height: 21px;
+}
+
+.repair-booking__field::placeholder {
+  color: rgba(0, 0, 0, 0.6);
+  opacity: 1;
+}
+
+.repair-booking__field:focus-visible {
+  outline: 2px solid #c6e131;
+  outline-offset: 2px;
+}
+
+.repair-booking__field--message {
+  grid-column: 2 / 4;
+  padding-top: 18px;
+  resize: none;
+}
+
+.repair-booking__actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  gap: 14px;
+  margin-top: 26px;
+}
+
+.repair-booking__upload {
+  display: flex;
+  min-width: 0;
+  height: 57px;
+  align-items: center;
+  gap: 10px;
+}
+
+.repair-booking__upload-icon {
+  width: 20px;
+  height: 20px;
+  max-width: none;
+}
+
+.repair-booking__upload-text {
+  overflow: hidden;
+  font-size: 16px;
+  text-decoration: underline;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.repair-booking__file {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.repair-booking__upload:focus-within {
+  outline: 2px solid #c6e131;
+  outline-offset: 3px;
+}
+
+.repair-booking__consent {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  line-height: 20px;
+  cursor: pointer;
+}
+
+.repair-booking__checkbox {
+  width: 23px;
+  height: 23px;
+  flex: none;
+  margin: 0;
+  border: 1px solid #ffffff;
+  border-radius: 6.9px;
+  appearance: none;
+  cursor: pointer;
+}
+
+.repair-booking__checkbox:checked {
+  background: url('/assets/images/repair-booking/check.svg') center / 10.35px 8.05px no-repeat;
+}
+
+.repair-booking__checkbox:focus-visible {
+  outline: 2px solid #c6e131;
+  outline-offset: 2px;
+}
+
+.repair-booking__consent-text {
+  white-space: nowrap;
+}
+
+.repair-booking__policy {
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, 0.5);
+  text-underline-offset: 3px;
+}
+
+.repair-booking__submit {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 57px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 52px 0 5px;
+  border: 0;
+  border-radius: 10px;
+  background: #c74500;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.repair-booking__submit:hover,
+.repair-booking__submit:focus-visible {
+  background: #a13903;
+}
+
+.repair-booking__arrow-box {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  display: grid;
+  width: 47px;
+  height: 47px;
+  place-items: center;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.repair-booking__arrow {
+  width: 20px;
+  height: 20px;
+  max-width: none;
+}
+
+.repair-booking__status {
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+@media (max-width: 1350px) {
+  .repair-booking__consent-text {
+    white-space: normal;
+  }
+}
+
+@media (max-width: 1100px) {
+  .repair-booking {
+    height: auto;
+    padding-bottom: 50px;
+  }
+
+  .repair-booking__mark {
+    opacity: 0.25;
+  }
+
+  .repair-booking__fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .repair-booking__field--message {
+    grid-column: 1 / -1;
+    height: 90px;
+  }
+
+  .repair-booking__actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 14px;
+  }
+
+  .repair-booking__submit {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+}
+
+@media (max-width: 760px) {
+  .repair-booking__content {
+    padding: 40px 30px 0;
+  }
+
+  .repair-booking__heading {
+    font-size: 30px;
+    line-height: 39px;
+  }
+
+  .repair-booking__description {
+    font-size: 18px;
+    line-height: 23px;
+  }
+
+  .repair-booking__form {
+    margin-top: 30px;
+  }
+
+  .repair-booking__fields {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .repair-booking__field--message {
+    grid-column: auto;
+    height: 122px;
+  }
+
+  .repair-booking__actions {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    margin-top: 26px;
+  }
+
+  .repair-booking__upload {
+    height: 21px;
+  }
+
+  .repair-booking__submit {
+    margin-top: 25px;
+  }
+
+  .repair-booking__consent {
+    order: 1;
+    align-items: flex-start;
+    margin-top: 20px;
+  }
+
+  .repair-booking__consent-text {
+    white-space: normal;
+  }
+
+  .repair-booking__policy {
+    display: block;
+  }
+
+  .repair-booking__mark {
+    display: none;
+  }
+}
+
+@media (max-width: 576px) {
+  .repair-booking {
+    width: calc(100vw - 40px);
+    min-height: 886px;
+    margin: 60px 0 0 20px;
+    padding-bottom: 44px;
+  }
+
+  .repair-booking--service {
+    width: calc(100% - 40px);
+  }
+
+  .repair-booking__mobile-break {
+    display: block;
+  }
+
+  .repair-booking__heading {
+    font-size: clamp(24px, 7.46vw, 30px);
+  }
+
+  .repair-booking__description {
+    margin-top: 12px;
+  }
+
+  .repair-booking__checkbox:checked {
+    background-image: url('/assets/images/repair-booking/check-mobile.svg');
+  }
+}

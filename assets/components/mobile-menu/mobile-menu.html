@@ -1,0 +1,56 @@
+<nav class="mobile-menu" id="mobile-menu" aria-label="Мобильная навигация" inert>
+  <div class="mobile-menu__content">
+    <ul class="mobile-menu__list">
+      <li class="mobile-menu__item"><a class="mobile-menu__link" href="./about.html">О сервисе</a></li>
+      <li class="mobile-menu__item">
+        <button class="mobile-menu__link mobile-menu__services-toggle" type="button" aria-controls="mobile-services" aria-expanded="false">
+          Услуги<img class="mobile-menu__arrow mobile-menu__services-arrow" src="/assets/images/menu/chevron.svg" width="6.02383" height="10.5" alt="">
+        </button>
+        <ul class="mobile-menu__submenu mobile-menu__submenu--collapsed" id="mobile-services">
+          <li><a class="mobile-menu__sublink" href="./service.html">Слесарный ремонт</a></li>
+          <li><a class="mobile-menu__sublink" href="#engine-gearbox">Ремонт двигателя/КПП</a></li>
+          <li><a class="mobile-menu__sublink" href="#diagnostics">Диагностика</a></li>
+          <li><a class="mobile-menu__sublink" href="#car-wash">Автомойка</a></li>
+          <li><a class="mobile-menu__sublink" href="#parts">Запчасти</a></li>
+          <li><a class="mobile-menu__sublink" href="#anticorrosion">Антикоррозийная обработка</a></li>
+        </ul>
+      </li>
+      <li class="mobile-menu__item"><a class="mobile-menu__link" href="./guarantees.html">Гарантии</a></li>
+      <li class="mobile-menu__item"><a class="mobile-menu__link" href="./multimedia.html">Мультимедиа</a></li>
+      <li class="mobile-menu__item"><a class="mobile-menu__link" href="./offers.html">Акции</a></li>
+      <li class="mobile-menu__item"><a class="mobile-menu__link" href="./contacts.html">Контакты</a></li>
+      <li class="mobile-menu__item">
+        <button class="mobile-menu__link mobile-menu__jobs-toggle" type="button" aria-controls="mobile-jobs" aria-expanded="false">
+          Вакансии<img class="mobile-menu__arrow mobile-menu__jobs-arrow" src="/assets/images/menu/chevron.svg" width="6.02383" height="10.5" alt="">
+        </button>
+        <ul class="mobile-menu__submenu mobile-menu__submenu--collapsed" id="mobile-jobs">
+          <li><a class="mobile-menu__sublink" href="./vacancy-master.html">Мастер-приёмщик СТО</a></li>
+          <li><a class="mobile-menu__sublink" href="./about.html#vacancy-cashier">Кассир-кладовщик</a></li>
+          <li><a class="mobile-menu__sublink" href="./about.html#vacancy-mechanic">Автослесарь</a></li>
+        </ul>
+      </li>
+    </ul>
+    <button class="mobile-menu__search" type="button" aria-label="Поиск">
+      <img class="mobile-menu__search-icon" src="/assets/images/mobile-menu/search.svg" width="19.4128" height="19.4143" alt="">
+    </button>
+    <img class="mobile-menu__divider" src="/assets/images/mobile-menu/divider.svg" width="362" height="1" alt="">
+    <div class="mobile-menu__details">
+      <span class="mobile-menu__address">Ижевск, ул.Автозаводская, 5а</span>
+      <span class="mobile-menu__schedule">Ежедневно с 8:00 до 20:00</span>
+      <a class="mobile-menu__phone" href="tel:+73412770949">+7 (3412) 77-09-49</a>
+      <a class="mobile-menu__callback" href="#request">Обратный звонок</a>
+    </div>
+    <div class="mobile-menu__actions">
+      <a class="mobile-menu__button mobile-menu__button--business" href="#business">Корпоративным клиентам</a>
+      <a class="mobile-menu__button mobile-menu__button--request" href="#request">Записаться на ремонт</a>
+    </div>
+  </div>
+  <div class="mobile-menu__search-view" hidden>
+    <h2 class="mobile-menu__search-heading">Поиск по сайту</h2>
+    <form class="mobile-menu__search-form" role="search">
+      <input class="mobile-menu__search-field" type="search" name="q" aria-label="Поисковый запрос" placeholder="Что ищете?" required>
+      <button class="mobile-menu__search-submit" type="submit">НАЙТИ</button>
+      <p class="mobile-menu__search-notice" role="status" hidden>Поиск пока не подключён.</p>
+    </form>
+  </div>
+</nav>

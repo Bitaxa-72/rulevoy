@@ -1,0 +1,118 @@
+.service-description {
+  display: flex;
+  width: min(1660px, calc(100% - 48px));
+  flex-direction: column;
+  gap: 32px;
+  margin: 0 0 120px max(24px, calc((100vw - 1660px) / 2));
+  word-break: break-word;
+}
+
+.service-description__intro,
+.service-description__outro {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 23px;
+}
+
+.service-description__intro {
+  margin: 0;
+}
+
+.service-description__repair {
+  width: 782px;
+  max-width: 100%;
+}
+
+.service-description__subheading {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.service-description__list {
+  display: grid;
+  gap: 14px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.service-description__item {
+  display: grid;
+  min-height: 23px;
+  grid-template-columns: 20px minmax(0, 1fr);
+  gap: 12px;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 23px;
+}
+
+.service-description__check {
+  color: #c6e131;
+  font-family: 'Font Awesome 5 Free';
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 21px;
+}
+
+.service-description__outro {
+  display: grid;
+  gap: 14px;
+}
+
+.service-description__outro p {
+  width: calc(100% - 14px);
+  margin: 0;
+}
+
+.service-description__guarantee-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.service-description__guarantee-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 576px) {
+  .service-description {
+    width: calc(100% - 41px);
+    margin-right: 0;
+    margin-bottom: 60px;
+    margin-left: 20px;
+  }
+
+  .service-description__intro,
+  .service-description__outro {
+    font-size: 16px;
+    line-height: 21px;
+  }
+
+  .service-description__intro,
+  .service-description__subheading {
+    max-width: 353px;
+  }
+
+  .service-description__repair {
+    width: 100%;
+  }
+
+  .service-description__subheading {
+    font-size: 20px;
+  }
+
+  .service-description__item {
+    min-height: 22px;
+    font-size: 16px;
+    line-height: 21px;
+  }
+
+  .service-description__outro p {
+    width: 100%;
+  }
+
+  .service-description__desktop-break {
+    display: none;
+  }
+}

@@ -1,0 +1,240 @@
+.completed-works {
+  position: relative;
+  width: min(1660px, calc(100% - 48px));
+  margin: 0 0 120px max(24px, calc((100vw - 1660px) / 2));
+}
+
+.completed-works__heading {
+  margin: 0;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 47px;
+}
+
+.completed-works__viewport {
+  margin-top: 40px;
+  overflow: hidden;
+  touch-action: pan-y;
+}
+
+.completed-works__track {
+  display: flex;
+}
+
+.completed-works__slide {
+  display: grid;
+  width: 100%;
+  flex: 0 0 100%;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.completed-works__info {
+  min-width: 0;
+  min-height: 364px;
+  margin-right: 2px;
+  padding: 40px;
+  border-radius: 20px;
+  background: #ffffff;
+}
+
+.completed-works__title {
+  margin: 0;
+  color: #123b63;
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 34px;
+}
+
+.completed-works__divider {
+  height: 1px;
+  margin-top: 40px;
+  background: rgb(18 59 99 / 15%);
+}
+
+.completed-works__detail {
+  display: grid;
+  gap: 8px;
+  margin-top: 29px;
+  font-size: 22px;
+  line-height: 26px;
+}
+
+.completed-works__detail--price {
+  margin-top: 26px;
+}
+
+.completed-works__label,
+.completed-works__value {
+  margin: 0;
+}
+
+.completed-works__label {
+  font-weight: 600;
+}
+
+.completed-works__photo {
+  position: relative;
+  min-width: 0;
+  height: 364px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.completed-works__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.completed-works__badge {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  display: grid;
+  height: 50px;
+  min-width: 64px;
+  place-items: center;
+  padding: 0 20px;
+  border-radius: 10px;
+  background: #c6e131;
+  color: #123b63;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.completed-works__controls {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  gap: 14px;
+}
+
+.completed-works__previous,
+.completed-works__next {
+  display: grid;
+  width: 47px;
+  height: 47px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid rgb(0 0 0 / 60%);
+  border-radius: 8px;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.completed-works__arrow {
+  width: 20px;
+  height: 20px;
+  max-width: none;
+  transition: filter var(--hover-transition);
+}
+
+.completed-works__arrow--previous {
+  transform: rotate(135deg) scaleY(-1);
+}
+
+.completed-works__arrow--next {
+  transform: rotate(45deg);
+}
+
+.completed-works__previous:focus-visible,
+.completed-works__next:focus-visible {
+  outline: 2px solid #c6e131;
+  outline-offset: 3px;
+}
+
+@media (hover: hover) {
+  .completed-works__previous:hover,
+  .completed-works__next:hover {
+    border-color: #123b63;
+    background: #123b63;
+  }
+
+  .completed-works__previous:hover .completed-works__arrow,
+  .completed-works__next:hover .completed-works__arrow {
+    filter: brightness(0) invert(1);
+  }
+}
+
+@media (max-width: 1200px) {
+  .completed-works__slide {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .completed-works__info {
+    grid-column: 1 / -1;
+    min-height: 0;
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .completed-works {
+    width: calc(100% - 40px);
+    margin-right: 0;
+    margin-bottom: 60px;
+    margin-left: 20px;
+  }
+
+  .completed-works__heading {
+    max-width: 239px;
+    font-size: 30px;
+    line-height: 39px;
+  }
+
+  .completed-works__viewport {
+    margin-top: 26px;
+  }
+
+  .completed-works__slide {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .completed-works__info {
+    min-height: 330px;
+    padding: 30px;
+  }
+
+  .completed-works__title {
+    font-size: 24px;
+    line-height: 30px;
+  }
+
+  .completed-works__divider {
+    margin-top: 20px;
+  }
+
+  .completed-works__detail {
+    margin-top: 23px;
+    font-size: 20px;
+    line-height: 26px;
+  }
+
+  .completed-works__detail--price {
+    margin-top: 20px;
+  }
+
+  .completed-works__photo {
+    height: auto;
+    aspect-ratio: 362 / 241;
+  }
+
+  .completed-works__photo--before {
+    margin-top: 20px;
+  }
+
+  .completed-works__photo--after {
+    margin-top: 12px;
+  }
+
+  .completed-works__controls {
+    position: static;
+    justify-content: center;
+    width: max-content;
+    margin: 20px auto 0;
+  }
+}

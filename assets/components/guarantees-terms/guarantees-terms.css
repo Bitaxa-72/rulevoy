@@ -1,0 +1,135 @@
+.guarantees-terms {
+  display: flex;
+  width: min(1660px, calc(100% - 48px));
+  flex-direction: column;
+  gap: 40px;
+  margin: 0 0 120px max(24px, calc((100vw - 1660px) / 2));
+}
+
+.guarantees-terms__heading {
+  margin: 0;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 47px;
+  text-transform: uppercase;
+}
+
+.guarantees-terms__columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.guarantees-terms__column,
+.guarantees-terms__list {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.guarantees-terms__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.guarantees-terms__column-heading,
+.guarantees-terms__work,
+.guarantees-terms__period {
+  display: flex;
+  min-height: 79px;
+  align-items: center;
+  margin: 0;
+  padding: 0 40px;
+  border-radius: 16px;
+}
+
+.guarantees-terms__column-heading {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 26px;
+  text-transform: uppercase;
+}
+
+.guarantees-terms__column-heading--work {
+  background: #123b63;
+}
+
+.guarantees-terms__column-heading--period {
+  background: #c74500;
+}
+
+.guarantees-terms__work,
+.guarantees-terms__period {
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 26px;
+}
+
+.guarantees-terms__work {
+  background: #ebf0f3;
+}
+
+.guarantees-terms__period {
+  background: #ffffff;
+}
+
+.guarantees-terms__mobile-break {
+  display: none;
+}
+
+@media (max-width: 1400px) {
+  .guarantees-terms__columns {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+
+  .guarantees-terms__period--desktop-only {
+    display: none;
+  }
+}
+
+@media (max-width: 576px) {
+  .guarantees-terms {
+    width: calc(100vw - 40px);
+    gap: 26px;
+    margin-bottom: 60px;
+    margin-left: 20px;
+  }
+
+  .guarantees-terms__heading {
+    font-size: 30px;
+    line-height: 39px;
+  }
+
+  .guarantees-terms__column,
+  .guarantees-terms__list {
+    gap: 14px;
+  }
+
+  .guarantees-terms__column-heading {
+    padding: 0 30px;
+    font-size: 20px;
+  }
+
+  .guarantees-terms__work,
+  .guarantees-terms__period {
+    min-height: 89px;
+    padding: 18px 30px;
+    font-size: 18px;
+  }
+
+  .guarantees-terms__work--wide {
+    padding-right: 22px;
+  }
+
+  .guarantees-terms__period {
+    background: #ebf0f3;
+  }
+
+  .guarantees-terms__mobile-break {
+    display: block;
+  }
+}

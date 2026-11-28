@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-2" y="-2" width="64" height="64"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(1px);clip-path:url(#bgblur_0_0_8_clip_path);height:100%;width:100%"></div></foreignObject><g id="Tag Container" data-figma-bg-blur-radius="2">
+<rect width="60" height="60" rx="30" fill="#C6E131"/>
+<rect x="0.5" y="0.5" width="59" height="59" rx="29.5" stroke="white" stroke-opacity="0.4"/>
+<path id="Polygon 2" d="M39 28.268C40.3333 29.0378 40.3333 30.9623 39 31.7321L27 38.6603C25.6667 39.4301 24 38.4678 24 36.9282L24 23.0718C24 21.5322 25.6667 20.5699 27 21.3397L39 28.268Z" fill="white"/>
+</g>
+<defs>
+<clipPath id="bgblur_0_0_8_clip_path" transform="translate(2 2)"><rect width="60" height="60" rx="30"/>
+</clipPath></defs>
+</svg>

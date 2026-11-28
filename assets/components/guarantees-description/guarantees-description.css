@@ -1,0 +1,29 @@
+.guarantees-description {
+  display: flex;
+  width: min(1660px, calc(100% - 48px));
+  flex-direction: column;
+  gap: 14px;
+  margin: 40px 0 120px max(24px, calc((100vw - 1660px) / 2));
+  word-break: break-word;
+}
+
+.guarantees-description__paragraph {
+  width: min(1652px, 100%);
+  margin: 0;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 23px;
+}
+
+.guarantees-description__paragraph--emphasis {
+  font-weight: 600;
+}
+
+@media (max-width: 576px) {
+  .guarantees-description {
+    width: calc(100vw - 40px);
+    margin-top: 26px;
+    margin-bottom: 60px;
+    margin-left: 20px;
+  }
+}

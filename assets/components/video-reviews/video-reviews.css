@@ -1,0 +1,278 @@
+.video-reviews {
+  --visible-slides: 3;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 108px;
+  width: min(1660px, calc(100vw - 48px));
+  margin: 120px 0 0 max(24px, calc((100vw - 1660px) / 2));
+}
+
+.video-reviews__heading {
+  grid-column: 1;
+  grid-row: 1;
+  margin: 0;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 47px;
+}
+
+.video-reviews__viewport {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  width: 100%;
+  min-width: 0;
+  margin-top: 40px;
+  overflow: hidden;
+  touch-action: pan-y;
+}
+
+.video-reviews__track {
+  display: flex;
+}
+
+.video-reviews__card {
+  position: relative;
+  width: calc((100% - (var(--visible-slides) - 1) * 20px) / var(--visible-slides));
+  min-width: 0;
+  height: 309px;
+  flex: none;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #ffffff;
+}
+
+.video-reviews__poster {
+  position: absolute;
+  top: 8px;
+  right: 7px;
+  bottom: 7px;
+  left: 8px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.video-reviews__image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+}
+
+.video-reviews__play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: block;
+  width: 80px;
+  height: 80px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  transform: translate(-50%, -50%);
+}
+
+.video-reviews__play-icon {
+  width: 80px;
+  height: 80px;
+  max-width: none;
+}
+
+.video-reviews__play-icon--hover {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--hover-transition);
+}
+
+.video-reviews__play:hover .video-reviews__play-icon--hover,
+.video-reviews__play:focus-visible .video-reviews__play-icon--hover {
+  opacity: 1;
+}
+
+.video-reviews__play:focus-visible {
+  outline: 3px solid #123b63;
+  outline-offset: 3px;
+}
+
+.video-reviews__notice {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  left: 18px;
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: rgba(18, 59, 99, 0.92);
+  color: #ffffff;
+  font-size: 15px;
+  line-height: 20px;
+  text-align: center;
+}
+
+.video-reviews__controls {
+  display: flex;
+  grid-column: 2;
+  grid-row: 1;
+  gap: 14px;
+}
+
+.video-reviews__previous,
+.video-reviews__next {
+  display: grid;
+  width: 47px;
+  height: 47px;
+  flex: none;
+  place-items: center;
+  padding: 0;
+  border: 1px solid rgba(0, 0, 0, 0.6);
+  border-radius: 8px;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.video-reviews__arrow {
+  width: 20px;
+  height: 20px;
+  max-width: none;
+  transition: filter var(--hover-transition);
+}
+
+.video-reviews__arrow--next {
+  transform: rotate(45deg);
+}
+
+.video-reviews__arrow--previous {
+  transform: rotate(135deg) scaleY(-1);
+}
+
+@media (hover: hover) {
+  .video-reviews__previous:hover,
+  .video-reviews__next:hover {
+    border-color: #123b63;
+    background: #123b63;
+  }
+
+  .video-reviews__previous:hover .video-reviews__arrow,
+  .video-reviews__next:hover .video-reviews__arrow {
+    filter: brightness(0) invert(1);
+  }
+}
+
+.video-reviews__previous:focus-visible,
+.video-reviews__next:focus-visible {
+  outline: 2px solid #c6e131;
+  outline-offset: 3px;
+}
+
+@media (max-width: 1200px) {
+  .video-reviews {
+    --visible-slides: 2;
+  }
+}
+
+@media (max-width: 760px) {
+  .video-reviews {
+    --visible-slides: 1;
+  }
+
+  .video-reviews__card {
+    height: auto;
+    aspect-ratio: 540 / 309;
+  }
+
+}
+
+@media (max-width: 576px) {
+  .video-reviews {
+    grid-template-columns: 1fr;
+    width: calc(100vw - 40px);
+    margin: 60px 0 0 20px;
+  }
+
+  .video-reviews__heading {
+    font-size: 30px;
+    line-height: 39px;
+  }
+
+  .video-reviews__viewport {
+    grid-column: 1;
+    margin-top: 26px;
+  }
+
+  .video-reviews__card {
+    aspect-ratio: 362 / 249;
+  }
+
+  .video-reviews__poster {
+    right: 8px;
+    bottom: 8px;
+  }
+
+  .video-reviews__play {
+    width: 60px;
+    height: 60px;
+  }
+
+  .video-reviews__play-icon {
+    width: 60px;
+    height: 60px;
+  }
+
+  .video-reviews__controls {
+    grid-column: 1;
+    grid-row: 3;
+    justify-self: center;
+    margin-top: 20px;
+  }
+}
+
+.video-reviews__card--multimedia {
+  height: auto;
+  aspect-ratio: auto;
+  overflow: visible;
+  border-radius: 0;
+  background: transparent;
+}
+
+.video-reviews__media {
+  position: relative;
+  height: 309px;
+  border-radius: 20px;
+  background: #ffffff;
+}
+
+.video-reviews__caption {
+  max-width: 525px;
+  margin: 20px 0 0;
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 30px;
+}
+
+@media (max-width: 760px) {
+  .video-reviews__media {
+    height: auto;
+    aspect-ratio: 540 / 309;
+  }
+}
+
+@media (max-width: 576px) {
+  .video-reviews--multimedia {
+    width: calc(100% - 40px);
+  }
+
+  .video-reviews__media {
+    aspect-ratio: 362 / 249;
+  }
+
+  .video-reviews__caption {
+    max-width: 312px;
+    margin-top: 16px;
+    font-size: 22px;
+    line-height: 30px;
+  }
+}

@@ -1,0 +1,20 @@
+<section class="service-review" id="review" aria-labelledby="service-review-heading">
+  <img class="service-review__mark" src="/assets/images/repair-booking/mark.svg" width="587" height="587" alt="">
+  <div class="service-review__content">
+    <h2 class="service-review__heading" id="service-review-heading"><span class="service-review__accent">ОСТАВЬТЕ</span><br class="service-review__mobile-break"> ОТЗЫВ О НАШЕЙ РАБОТЕ</h2>
+    <p class="service-review__description">Нам важно ваше мнение! Поделитесь впечатлениями <br class="service-review__mobile-break">о работе нашего автосервиса</p>
+    <form class="service-review__form">
+      <div class="service-review__fields">
+        <input class="service-review__field" type="text" name="name" autocomplete="name" placeholder="Ваше имя*" aria-label="Ваше имя" required>
+        <input class="service-review__field" type="tel" name="phone" autocomplete="tel" placeholder="Ваш телефон*" aria-label="Ваш телефон" required>
+        <textarea class="service-review__field service-review__field--message" name="message" placeholder="Ваш отзыв" aria-label="Ваш отзыв" required></textarea>
+      </div>
+      <div class="service-review__actions">
+        <label class="service-review__upload file-upload"><img class="service-review__upload-icon" src="/assets/images/repair-booking/upload.svg" width="20" height="20" alt=""><span class="service-review__upload-text">Загрузить файл</span><input class="service-review__file" type="file" name="attachment"></label>
+        <label class="service-review__consent"><input class="service-review__checkbox" type="checkbox" name="consent" required checked><span class="service-review__consent-text">Согласен с условиями <span class="service-review__policy">обработки персональных данных</span></span></label>
+        <button class="service-review__submit" type="submit"><span class="service-review__submit-label">ОТПРАВИТЬ</span><span class="service-review__arrow-box"><img class="service-review__arrow" src="/assets/images/repair-booking/arrow-right.svg" width="20" height="20" alt=""></span></button>
+      </div>
+      <p class="service-review__status" role="status" hidden>Отправка пока не подключена. Позвоните нам: +7 (3412) 77-09-49.</p>
+    </form>
+  </div>
+</section>

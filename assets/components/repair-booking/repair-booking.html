@@ -1,0 +1,22 @@
+<section class="repair-booking" aria-labelledby="repair-booking-heading">
+  <img class="repair-booking__mark" src="/assets/images/repair-booking/mark.svg" width="587" height="587" alt="">
+  <div class="repair-booking__content">
+    <h2 class="repair-booking__heading" id="repair-booking-heading"><span class="repair-booking__accent">ЗАПИСАТЬСЯ</span><br class="repair-booking__mobile-break"> НА РЕМОНТ АВТОМОБИЛЯ</h2>
+    <p class="repair-booking__description">Специалист свяжется с вами <br class="repair-booking__mobile-break">в течение 15 минут</p>
+    <form class="repair-booking__form">
+      <div class="repair-booking__fields">
+        <input class="repair-booking__field" type="text" name="name" autocomplete="name" placeholder="Ваше имя*" aria-label="Ваше имя" required>
+        <input class="repair-booking__field" type="tel" name="phone" autocomplete="tel" placeholder="Ваш телефон*" aria-label="Ваш телефон" required>
+        <input class="repair-booking__field" type="text" name="car" placeholder="Марка и модель автомобиля*" aria-label="Марка и модель автомобиля" required>
+        <input class="repair-booking__field" type="email" name="email" autocomplete="email" placeholder="E-Mail" aria-label="E-Mail">
+        <textarea class="repair-booking__field repair-booking__field--message" name="message" placeholder="Опишите проблему или необходимую услугу" aria-label="Опишите проблему или необходимую услугу"></textarea>
+      </div>
+      <div class="repair-booking__actions">
+        <label class="repair-booking__upload file-upload"><img class="repair-booking__upload-icon" src="/assets/images/repair-booking/upload.svg" width="20" height="20" alt=""><span class="repair-booking__upload-text">Загрузить файл</span><input class="repair-booking__file" type="file" name="attachment"></label>
+        <label class="repair-booking__consent"><input class="repair-booking__checkbox" type="checkbox" name="consent" required checked><span class="repair-booking__consent-text">Согласен с условиями <span class="repair-booking__policy">обработки персональных данных</span></span></label>
+        <button class="repair-booking__submit" type="submit"><span>ЗАПИСАТЬСЯ НА РЕМОНТ</span><span class="repair-booking__arrow-box"><img class="repair-booking__arrow" src="/assets/images/repair-booking/arrow-right.svg" width="20" height="20" alt=""></span></button>
+      </div>
+      <p class="repair-booking__status" role="status" hidden>Отправка пока не подключена. Позвоните нам: +7 (3412) 77-09-49.</p>
+    </form>
+  </div>
+</section>

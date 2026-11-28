@@ -1,0 +1,298 @@
+@font-face {
+  font-family: 'Font Awesome 5 Free';
+  src: url('/assets/fonts/fa-solid-900.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 900;
+  font-display: block;
+}
+
+.about {
+  position: relative;
+  width: calc(100vw - 260px);
+  max-width: 1660px;
+  height: 752px;
+  margin: 120px 0 0 130px;
+}
+
+.about__heading {
+  position: absolute;
+  top: 0;
+  left: 0;
+  margin: 0;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 47px;
+}
+
+.about__photo {
+  position: absolute;
+  top: 87px;
+  right: 0;
+  width: 698px;
+  height: 665px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.about__image {
+  position: absolute;
+  top: -1.53%;
+  left: 0.03%;
+  width: auto;
+  min-width: 100%;
+  max-width: none;
+  height: 114.01%;
+  object-fit: cover;
+}
+
+.about__intro,
+.about__description {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 23px;
+}
+
+.about__emphasis {
+  font-weight: 500;
+}
+
+.about__intro {
+  position: absolute;
+  top: 87px;
+  left: 0;
+  width: 909px;
+}
+
+.about__advantages {
+  position: absolute;
+  top: 188px;
+  left: 0;
+  width: 874px;
+}
+
+.about__subheading {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.about__list {
+  display: grid;
+  gap: 14px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about__item {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  gap: 12px;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 23px;
+}
+
+.about__guarantee-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.about__guarantee-link:hover {
+  text-decoration: underline;
+}
+
+.about__check {
+  color: #c6e131;
+  font-family: 'Font Awesome 5 Free';
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+.about__service {
+  position: absolute;
+  top: 499px;
+  left: 0;
+  width: 909px;
+}
+
+.about__description {
+  margin-top: 20px;
+}
+
+.about__more {
+  position: absolute;
+  top: 695px;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 268px;
+  height: 57px;
+  border: 1px solid #123b63;
+  border-radius: 10px;
+  color: #123b63;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+@media (hover: hover) {
+  .about__more:hover {
+    background-color: var(--outlined-hover-background);
+  }
+}
+
+@media (max-width: 1919px) {
+  .about {
+    width: calc(100% - 48px);
+    margin-right: auto;
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 1660px) {
+  .about {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.78fr);
+    column-gap: 36px;
+    height: auto;
+  }
+
+  .about__heading {
+    position: static;
+    grid-column: 1 / -1;
+    margin-bottom: 40px;
+  }
+
+  .about__photo {
+    position: relative;
+    top: auto;
+    right: auto;
+    grid-column: 2;
+    grid-row: 2 / 6;
+    width: 100%;
+    height: 100%;
+    min-height: 560px;
+  }
+
+  .about__intro,
+  .about__advantages,
+  .about__service,
+  .about__more {
+    position: static;
+    grid-column: 1;
+    width: auto;
+  }
+
+  .about__intro {
+    grid-row: 2;
+  }
+
+  .about__advantages {
+    grid-row: 3;
+    margin-top: 30px;
+  }
+
+  .about__service {
+    grid-row: 4;
+    margin-top: 30px;
+  }
+
+  .about__more {
+    grid-row: 5;
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 1100px) {
+  .about {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .about__heading {
+    margin-bottom: 26px;
+    font-size: 30px;
+    line-height: 39px;
+  }
+
+  .about__photo {
+    width: 100%;
+    height: clamp(340px, 46vw, 520px);
+    min-height: 0;
+    margin-bottom: 30px;
+  }
+
+  .about__intro,
+  .about__advantages,
+  .about__service,
+  .about__more {
+    width: 100%;
+  }
+
+  .about__advantages,
+  .about__service {
+    margin-top: 32px;
+  }
+
+  .about__more {
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 576px) {
+  .about {
+    width: calc(100% - 40px);
+    margin-top: 60px;
+  }
+
+  .about__heading {
+    margin-bottom: 26px;
+    font-size: clamp(23px, 7.2vw, 30px);
+    letter-spacing: -0.04px;
+    line-height: 39px;
+  }
+
+  .about__photo {
+    height: 340px;
+  }
+
+  .about__image {
+    top: 0;
+    left: -7.31%;
+    width: auto;
+    height: 100%;
+  }
+
+  .about__intro,
+  .about__description,
+  .about__item {
+    font-size: 16px;
+  }
+
+  .about__intro {
+    line-height: 1.5;
+  }
+
+  .about__item {
+    line-height: 21px;
+    letter-spacing: 0.15px;
+  }
+
+  .about__description {
+    line-height: 21px;
+  }
+
+  .about__subheading {
+    font-size: 20px;
+    line-height: 26px;
+  }
+
+  .about__more {
+    width: 100%;
+  }
+}

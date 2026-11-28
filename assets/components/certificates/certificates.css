@@ -1,0 +1,172 @@
+.certificates {
+  width: 100%;
+  height: 713px;
+  margin-top: 120px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.certificates--about-service {
+  height: 695px;
+}
+
+.certificates__inner {
+  width: min(1660px, calc(100% - 48px));
+  margin: 80px auto 0;
+}
+
+.certificates__header {
+  display: flex;
+  height: 47px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.certificates__heading {
+  margin: 0;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 47px;
+}
+
+.certificates__controls {
+  display: flex;
+  gap: 14px;
+}
+
+.certificates__previous,
+.certificates__next {
+  display: grid;
+  width: 47px;
+  height: 47px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid rgba(0, 0, 0, 0.6);
+  border-radius: 8px;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.certificates__arrow {
+  width: 20px;
+  height: 20px;
+  max-width: none;
+  transition: filter var(--hover-transition);
+}
+
+.certificates__arrow--next {
+  transform: rotate(45deg);
+}
+
+.certificates__arrow--previous {
+  transform: rotate(135deg) scaleY(-1);
+}
+
+@media (hover: hover) {
+  .certificates__previous:hover,
+  .certificates__next:hover {
+    border-color: #123b63;
+    background: #123b63;
+  }
+
+  .certificates__previous:hover .certificates__arrow,
+  .certificates__next:hover .certificates__arrow {
+    filter: brightness(0) invert(1);
+  }
+}
+
+.certificates__viewport {
+  margin-top: 40px;
+  overflow: hidden;
+}
+
+.certificates__track {
+  display: flex;
+}
+
+.certificates__card {
+  width: 260px;
+  flex: none;
+}
+
+.certificates__visual {
+  position: relative;
+  width: 260px;
+  height: 356px;
+  display: block;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 10px;
+  background: #f6f6f6;
+  cursor: pointer;
+}
+
+.certificates__visual--award {
+  background: linear-gradient(180deg, #09194c, #010a35);
+}
+
+.certificates__visual:focus-visible {
+  outline: 3px solid #c6e131;
+  outline-offset: -3px;
+}
+
+.certificates__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.certificates__image--award {
+  position: absolute;
+  top: 67.9px;
+  left: 17.6px;
+  width: 226.34px;
+  height: 226.34px;
+  max-width: none;
+  object-fit: contain;
+}
+
+.certificates__caption {
+  margin: 20px 0 0;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+@media (max-width: 576px) {
+  .certificates {
+    height: 589px;
+    margin-top: 60px;
+  }
+
+  .certificates__inner {
+    width: calc(100% - 40px);
+    margin-top: 50px;
+  }
+
+  .certificates__header {
+    height: 39px;
+  }
+
+  .certificates__heading {
+    font-size: 30px;
+    line-height: 39px;
+  }
+
+  .certificates__controls {
+    display: none;
+  }
+
+  .certificates__viewport {
+    width: calc(100% + 20px);
+    margin-top: 26px;
+  }
+
+  .certificates__caption {
+    margin-top: 16px;
+    font-size: 20px;
+    line-height: 26px;
+  }
+}

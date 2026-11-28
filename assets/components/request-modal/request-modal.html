@@ -1,0 +1,19 @@
+<dialog class="request-modal" aria-labelledby="request-modal-heading">
+  <form class="request-modal__form">
+    <button class="request-modal__close" type="button" aria-label="Закрыть заявку"><img class="request-modal__close-icon" src="/assets/images/dialogs/close.svg" width="24.5" height="23.75" alt=""></button>
+    <h2 class="request-modal__heading" id="request-modal-heading"><span class="request-modal__accent">ОСТАВИТЬ</span> ЗАЯВКУ</h2>
+    <p class="request-modal__description">Заполните форму, и мы свяжемся с вами в ближайшее время</p>
+    <div class="request-modal__fields">
+      <input class="request-modal__field" type="text" name="name" autocomplete="name" placeholder="Ваше имя*" aria-label="Ваше имя" required>
+      <input class="request-modal__field" type="tel" name="phone" autocomplete="tel" placeholder="Ваш телефон *" aria-label="Ваш телефон" required>
+      <input class="request-modal__field" type="text" name="car" placeholder="Марка и модель автомобиля*" aria-label="Марка и модель автомобиля" required>
+      <input class="request-modal__field" type="email" name="email" autocomplete="email" placeholder="E-Mail" aria-label="E-Mail">
+    </div>
+    <div class="request-modal__actions">
+      <label class="request-modal__upload file-upload"><img class="request-modal__upload-icon" src="/assets/images/dialogs/upload.svg" width="20" height="20" alt=""><span class="request-modal__upload-text">Загрузить файл</span><input class="request-modal__file" type="file" name="attachment"></label>
+      <button class="request-modal__submit" type="submit"><span>ОТПРАВИТЬ</span><span class="request-modal__arrow-box"><img class="request-modal__arrow-icon" src="/assets/images/dialogs/arrow-right.svg" width="20" height="20" alt=""></span></button>
+    </div>
+    <label class="request-modal__consent"><input class="request-modal__checkbox" type="checkbox" name="consent" required><span>Согласен с условиями <span class="request-modal__policy">обработки персональных данных</span></span></label>
+    <p class="request-modal__status" role="status" hidden>Отправка пока не подключена. Позвоните нам: +7 (3412) 77-09-49.</p>
+  </form>
+</dialog>

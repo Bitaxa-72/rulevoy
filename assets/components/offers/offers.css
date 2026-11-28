@@ -1,0 +1,296 @@
+.offers {
+  width: min(1660px, calc(100% - 48px));
+  margin: 40px 0 171px max(24px, calc((100vw - 1660px) / 2));
+}
+
+.offers__list {
+  display: grid;
+  gap: 20px;
+}
+
+.offers__item {
+  min-width: 0;
+}
+
+.offers__question {
+  display: flex;
+  min-height: 79px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 40px;
+  border-radius: 16px;
+  background: var(--offers-question-background, #ffffff);
+  cursor: pointer;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 26px;
+  list-style: none;
+  transition: color var(--hover-transition), background-color var(--hover-transition);
+}
+
+.offers__question::-webkit-details-marker {
+  display: none;
+}
+
+.offers__question-text {
+  min-width: 0;
+}
+
+.offers__icon {
+  width: 30px;
+  height: 30px;
+  flex: 0 0 30px;
+  background: url('/assets/images/faq/chevron-mask.svg') center / 9px 16px no-repeat;
+}
+
+.offers__item[open] .offers__question {
+  color: #ffffff;
+  background: #123b63;
+}
+
+.offers__item[open] .offers__icon {
+  background-image: url('/assets/images/faq/chevron-open-mask.svg');
+  transform: rotate(-90deg);
+}
+
+.offers__question:focus-visible {
+  outline: 2px solid #c6e131;
+  outline-offset: 3px;
+}
+
+.offers__answer {
+  overflow: hidden;
+}
+
+.offers__details {
+  margin: 0;
+  padding: 22px 40px 14px;
+  font-size: 18px;
+  line-height: 23px;
+}
+
+.offers__details a {
+  color: #123b63;
+}
+
+.offers__answer--banner {
+  padding: 30px 0 20px;
+}
+
+.offers__banner {
+  position: relative;
+  height: 225px;
+  overflow: hidden;
+  border-radius: 20px;
+  color: #ffffff;
+  background: #123b63;
+}
+
+.offers__banner-photo {
+  position: absolute;
+  top: 0;
+  left: -80px;
+  width: 725px;
+  height: 225px;
+}
+
+.offers__banner-photo img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+}
+
+.offers__banner-chevron {
+  position: absolute;
+  top: 0;
+  left: 556px;
+  width: 183.597px;
+  height: 225.25px;
+  max-width: none;
+}
+
+.offers__banner-polygon {
+  display: none;
+}
+
+.offers__banner-label {
+  position: absolute;
+  top: 41px;
+  left: 777px;
+  margin: 0;
+  font-size: 22px;
+  line-height: 26px;
+  letter-spacing: 0.2px;
+}
+
+.offers__banner-price {
+  position: absolute;
+  top: 77px;
+  left: 777px;
+  margin: 0;
+  color: #c6e131;
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 57px;
+}
+
+.offers__banner-title {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  font-size: 34px;
+  font-weight: 600;
+  line-height: 44px;
+}
+
+.offers__banner-title-line {
+  position: absolute;
+  top: 85px;
+  left: 1133px;
+  white-space: nowrap;
+}
+
+.offers__banner-title-line--second {
+  top: 142px;
+  left: 777px;
+}
+
+.offers__completed {
+  --offers-question-background: #ebf0f3;
+  margin-top: 120px;
+}
+
+.offers__completed-heading {
+  margin: 0 0 40px;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 47px;
+  text-transform: uppercase;
+}
+
+@media (max-width: 1400px) {
+  .offers__banner {
+    --photo-height: clamp(225px, 30vw, 360px);
+    height: calc(var(--photo-height) + 288px);
+  }
+
+  .offers__banner-photo {
+    top: -7.5px;
+    left: 0;
+    width: calc(100% + 4.5px);
+    height: calc(var(--photo-height) + 7.5px);
+  }
+
+  .offers__banner-chevron {
+    display: none;
+  }
+
+  .offers__banner-polygon {
+    position: absolute;
+    top: calc(var(--photo-height) - 40px);
+    display: block;
+    width: 183px;
+    height: 69.282px;
+  }
+
+  .offers__banner-polygon--left {
+    left: -1px;
+  }
+
+  .offers__banner-polygon--right {
+    right: 0;
+  }
+
+  .offers__banner-polygon img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 69.282px;
+    height: 183px;
+    max-width: none;
+  }
+
+  .offers__banner-polygon--left img {
+    transform: translate(-50%, -50%) rotate(-90deg) scaleY(-1);
+  }
+
+  .offers__banner-polygon--right img {
+    transform: translate(-50%, -50%) rotate(-90deg);
+  }
+
+  .offers__banner-label {
+    top: calc(var(--photo-height) + 50px);
+    left: 21px;
+    font-size: 18px;
+  }
+
+  .offers__banner-price {
+    top: calc(var(--photo-height) + 87px);
+    left: 21px;
+    font-size: 34px;
+    line-height: 44px;
+  }
+
+  .offers__banner-title {
+    top: calc(var(--photo-height) + 132px);
+    right: 20px;
+    bottom: auto;
+    left: 21px;
+    font-size: 24px;
+    line-height: 31px;
+  }
+
+  .offers__banner-title-line {
+    position: static;
+    display: block;
+    white-space: normal;
+  }
+}
+
+@media (max-width: 576px) {
+  .offers {
+    width: calc(100% - 40px);
+    margin-top: 26px;
+    margin-right: 0;
+    margin-bottom: 70px;
+    margin-left: 20px;
+  }
+
+  .offers__list {
+    gap: 14px;
+  }
+
+  .offers__question {
+    min-height: 85px;
+    gap: 10px;
+    padding: 16px 12px 17px 20px;
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .offers__details {
+    padding: 20px 20px 16px;
+    font-size: 16px;
+    line-height: 21px;
+  }
+
+  .offers__answer--banner {
+    padding: 12px 0 0;
+  }
+
+  .offers__banner {
+    --photo-height: calc((100vw - 40px) * 0.621547);
+  }
+
+  .offers__completed {
+    margin-top: 60px;
+  }
+
+  .offers__completed-heading {
+    margin-bottom: 26px;
+    font-size: 30px;
+    line-height: 39px;
+  }
+}

@@ -1,0 +1,421 @@
+.hero {
+  position: relative;
+  width: 100%;
+  height: 771px;
+  margin-top: 20px;
+  color: #ffffff;
+}
+
+.hero__media {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.hero__image {
+  position: absolute;
+  top: -0.04%;
+  right: -3.05%;
+  width: auto;
+  height: 107.32%;
+  max-width: none;
+}
+
+.hero__shade {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(93.5437deg, rgba(9, 8, 19, 0.4) 28.123%, rgba(9, 8, 19, 0) 62.231%), linear-gradient(119.7757deg, rgba(0, 19, 33, 0.6) 40.737%, rgba(0, 19, 33, 0) 62.964%);
+}
+
+.hero__content {
+  position: absolute;
+  top: 161px;
+  left: 130px;
+  width: 755px;
+}
+
+.hero__title {
+  margin: 0;
+  font-size: 60px;
+  font-weight: 500;
+  line-height: 66px;
+  text-transform: uppercase;
+}
+
+.hero__description {
+  position: absolute;
+  top: 152px;
+  left: 0;
+  width: 755px;
+  margin: 0;
+  font-size: 26px;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.hero__actions {
+  position: absolute;
+  top: 270px;
+  left: 0;
+  display: flex;
+  gap: 20px;
+}
+
+.hero__button {
+  position: relative;
+  display: block;
+  width: 299px;
+  height: 57px;
+  padding: 0;
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 55px;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.hero__button--services {
+  border: 0;
+  background: #c74500;
+}
+
+.hero__button--services:hover,
+.hero__button--services:focus-visible {
+  background: #a13903;
+}
+
+.hero__button-text {
+  position: absolute;
+  top: 0;
+  left: 72px;
+  line-height: 57px;
+}
+
+.hero__button-icon {
+  position: absolute;
+  top: 5px;
+  right: 4.5px;
+  display: grid;
+  width: 47px;
+  height: 47px;
+  place-items: center;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.hero__button-arrow {
+  width: 20px;
+  height: 20px;
+  max-width: none;
+}
+
+.hero__button--video {
+  border: 1px solid #ffffff;
+  background: transparent;
+}
+
+.hero__button--video:hover,
+.hero__button--video:focus-visible {
+  border-color: transparent;
+  color: #000000;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.hero__awards {
+  position: absolute;
+  top: 556px;
+  right: 130px;
+  display: flex;
+  gap: 20px;
+  width: 350px;
+  height: 165px;
+}
+
+.hero__award {
+  position: relative;
+  width: 165px;
+  height: 165px;
+  flex: none;
+  overflow: hidden;
+  box-shadow: 0 5px 11px rgba(0, 0, 0, 0.1), 1px 21px 21px rgba(0, 0, 0, 0.09), 2px 47px 28px rgba(0, 0, 0, 0.05), 4px 83px 33px rgba(0, 0, 0, 0.01);
+}
+
+.hero__award-image {
+  position: absolute;
+  top: -2.42%;
+  left: -3.03%;
+  width: 107.27%;
+  height: 107.27%;
+  max-width: none;
+}
+
+.hero__benefits {
+  position: absolute;
+  top: 671px;
+  left: 130px;
+  display: flex;
+  gap: 16px;
+  width: 1029px;
+  height: 50px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hero__benefit {
+  position: relative;
+  display: flex;
+  height: 50px;
+  align-items: center;
+  padding: 0 19px 0 45px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+  background-image: linear-gradient(148.4565deg, rgba(255, 255, 255, 0.264), rgba(255, 255, 255, 0.066));
+  backdrop-filter: blur(10px);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.hero__benefit::before {
+  position: absolute;
+  top: 17px;
+  left: 19px;
+  width: 15px;
+  height: 15px;
+  border-radius: 4px;
+  background: #c6e131;
+  content: '';
+}
+
+.hero__benefit-link {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  padding: inherit;
+  color: inherit;
+  text-decoration: none;
+}
+
+.hero__benefit--specialists {
+  width: 244px;
+}
+
+.hero__benefit--warranty {
+  width: 218px;
+}
+
+.hero__benefit--equipment {
+  width: 283px;
+}
+
+.hero__benefit--pricing {
+  width: 236px;
+}
+
+@media (max-width: 1599px) {
+  .hero {
+    --hero-gutter: clamp(24px, 6.77vw, 108px);
+    --hero-award-size: clamp(100px, 8.594vw, 165px);
+  }
+
+  .hero__content {
+    left: var(--hero-gutter);
+    width: min(755px, calc(100% - 2 * var(--hero-gutter)));
+  }
+
+  .hero__title {
+    font-size: clamp(38px, 3.125vw, 60px);
+    line-height: 1.1;
+  }
+
+  .hero__description {
+    width: 100%;
+    font-size: clamp(20px, 1.354vw, 26px);
+  }
+
+  .hero__awards {
+    top: auto;
+    right: var(--hero-gutter);
+    bottom: 50px;
+    width: calc(2 * var(--hero-award-size) + 20px);
+    height: var(--hero-award-size);
+  }
+
+  .hero__award {
+    width: var(--hero-award-size);
+    height: var(--hero-award-size);
+  }
+
+  .hero__benefits {
+    top: auto;
+    bottom: 50px;
+    left: var(--hero-gutter);
+    width: auto;
+    max-width: calc(100% - 2 * var(--hero-gutter) - 2 * var(--hero-award-size) - 40px);
+    height: auto;
+    flex-wrap: wrap;
+    row-gap: 12px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .hero {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero {
+    height: 783px;
+  }
+
+  .hero__content {
+    top: 80px;
+  }
+
+  .hero__description {
+    top: 120px;
+  }
+
+  .hero__actions {
+    top: 240px;
+  }
+
+  .hero__awards {
+    --hero-award-size: 86px;
+    right: 20px;
+    bottom: 40px;
+    width: 86px;
+    height: 183px;
+    flex-direction: column;
+    gap: 11px;
+  }
+
+  .hero__benefits {
+    bottom: 40px;
+    left: 20px;
+    width: 242px;
+    max-width: none;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 12px;
+  }
+
+  .hero__benefit {
+    height: 43px;
+    flex: none;
+    padding: 0 12px 0 38px;
+    font-size: 14px;
+  }
+
+  .hero__benefit::before {
+    top: 13px;
+    left: 12px;
+  }
+
+  .hero__benefit--specialists {
+    width: 207px;
+  }
+
+  .hero__benefit--warranty {
+    width: 185px;
+  }
+
+  .hero__benefit--equipment {
+    width: 242px;
+  }
+
+  .hero__benefit--pricing {
+    width: 201px;
+  }
+}
+
+@media (max-width: 650px) {
+  .hero__actions {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .hero__button {
+    width: min(362px, calc(100vw - 40px));
+  }
+}
+
+@media (max-width: 576px) {
+  .hero__image {
+    top: 0;
+    right: -275px;
+    height: 941px;
+  }
+
+  .hero__shade {
+    background-image: linear-gradient(73.8066deg, rgba(9, 8, 19, 0.4) 27.766%, rgba(9, 8, 19, 0) 172.35%), linear-gradient(92deg, rgba(0, 19, 33, 0.6) 50.11%, rgba(0, 19, 33, 0) 82.216%);
+  }
+
+  .hero__content {
+    top: 50px;
+    left: 20px;
+    width: calc(100% - 40px);
+  }
+
+  .hero__title {
+    font-size: 38px;
+    line-height: normal;
+  }
+
+  .hero__description {
+    top: 0;
+    position: relative;
+    margin-top: 20px;
+    font-size: 20px;
+  }
+
+  .hero__actions {
+    top: 285px;
+    left: 0;
+    width: 100%;
+  }
+
+  .hero__button {
+    width: 100%;
+  }
+
+  .hero__button-text {
+    left: 0;
+    width: 100%;
+  }
+}
+
+@media (max-width: 396px) {
+  .hero {
+    height: 965px;
+  }
+
+  .hero__image {
+    height: 100%;
+  }
+
+  .hero__actions {
+    top: 317px;
+  }
+
+  .hero__benefits {
+    bottom: 160px;
+  }
+
+  .hero__awards {
+    bottom: 30px;
+    left: 20px;
+    width: 183px;
+    height: 86px;
+    flex-direction: row;
+  }
+}

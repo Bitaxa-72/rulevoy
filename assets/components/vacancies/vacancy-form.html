@@ -1,0 +1,16 @@
+<form class="vacancies__form" id="vacancies-form">
+  <h3 class="vacancies__form-heading"><span class="vacancies__form-accent">ОСТАВИТЬ ОТКЛИК</span><br class="vacancies__mobile-break"> НА ВАКАНСИЮ</h3>
+  <p class="vacancies__form-description">Заполните форму, и мы свяжемся <br class="vacancies__mobile-break">с вами в ближайшее время</p>
+  <div class="vacancies__fields">
+    <input class="vacancies__field" type="text" name="name" autocomplete="name" placeholder="Ваше имя*" aria-label="Ваше имя" required>
+    <input class="vacancies__field" type="tel" name="phone" autocomplete="tel" placeholder="Ваш телефон*" aria-label="Ваш телефон" required>
+    <span class="vacancies__select-wrap"><select class="vacancies__field vacancies__select" name="vacancy" aria-label="Вакансия" required><option value="" disabled selected>Вакансия*</option><option value="Мастер-приёмщик СТО">Мастер-приёмщик СТО</option><option value="Кассир-кладовщик">Кассир-кладовщик</option><option value="Автослесарь">Автослесарь</option></select><img class="vacancies__select-arrow" src="/assets/images/vacancies/select-desktop.svg" width="8.10836" height="15.5" alt=""></span>
+    <input class="vacancies__field" type="email" name="email" autocomplete="email" placeholder="E-Mail" aria-label="E-Mail">
+  </div>
+  <div class="vacancies__actions">
+    <label class="vacancies__upload file-upload"><img class="vacancies__upload-icon" src="/assets/images/repair-booking/upload.svg" width="20" height="20" alt=""><span class="vacancies__upload-text">Загрузить файл</span><input class="vacancies__file" type="file" name="attachment"></label>
+    <button class="vacancies__submit" type="submit"><span>ОТПРАВИТЬ</span><span class="vacancies__arrow-box"><picture><source media="(max-width: 576px)" srcset="/assets/images/vacancies/arrow-mobile.svg"><img class="vacancies__arrow" src="/assets/images/vacancies/arrow-desktop.svg" width="20" height="20" alt=""></picture></span></button>
+  </div>
+  <label class="vacancies__consent"><input class="vacancies__checkbox" type="checkbox" name="consent" required checked><span class="vacancies__consent-text">Согласен с условиями <span class="vacancies__policy">обработки персональных данных</span></span></label>
+  <p class="vacancies__status" role="status" hidden>Отправка пока не подключена. Позвоните нам: +7 (3412) 77-09-49.</p>
+</form>

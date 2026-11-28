@@ -1,0 +1,7 @@
+node_modules/
+dist/
+publick/
+.env
+.env.*
+!.env.example
+*.log

@@ -1,0 +1,219 @@
+.service-banner {
+  position: relative;
+  width: min(1660px, calc(100% - 48px));
+  height: 225px;
+  margin: 120px 0 0 max(24px, calc((100vw - 1660px) / 2));
+  overflow: hidden;
+  border-radius: 20px;
+  color: #ffffff;
+  background: #123b63;
+}
+
+.service-banner__backfill {
+  display: none;
+}
+
+.service-banner__photo {
+  position: absolute;
+  top: 0;
+  left: -80px;
+  display: block;
+  width: calc(40.72289% + 80px);
+  height: 225px;
+}
+
+.service-banner__photo-image {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+}
+
+.service-banner__chevron {
+  position: absolute;
+  top: 0;
+  left: calc(40.72289% - 91.7985px);
+  width: 183.597px;
+  height: 225.25px;
+  max-width: none;
+}
+
+.service-banner__polygon-box {
+  display: none;
+}
+
+.service-banner__label {
+  position: absolute;
+  top: 66px;
+  left: 48.61446%;
+  margin: 0;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 26px;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+}
+
+.service-banner__title {
+  position: absolute;
+  top: 102px;
+  left: 48.61446%;
+  display: flex;
+  height: 57px;
+  align-items: center;
+  gap: 16px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.service-banner__title-main {
+  color: #c6e131;
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 57px;
+}
+
+.service-banner__title-detail {
+  position: relative;
+  top: 2px;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 47px;
+}
+
+.service-banner__mobile-break {
+  display: none;
+}
+
+@media (min-width: 1251px) and (max-width: 1600px) {
+  .service-banner__label,
+  .service-banner__title {
+    left: calc(40.72289% + 7.89%);
+  }
+
+  .service-banner__title-main {
+    font-size: clamp(29px, 2.75vw, 44px);
+  }
+
+  .service-banner__title-detail {
+    font-size: clamp(23px, 2.25vw, 36px);
+  }
+}
+
+@media (max-width: 1250px) {
+  .service-banner {
+    --photo-visible-height: clamp(225px, 27vw, 300px);
+    height: calc(var(--photo-visible-height) + 232px);
+  }
+
+  .service-banner__backfill {
+    position: absolute;
+    top: -7.5px;
+    left: 0;
+    display: block;
+    width: calc(100% + 4.5px);
+    height: calc(var(--photo-visible-height) + 7.5px);
+    max-width: none;
+    object-fit: cover;
+  }
+
+  .service-banner__photo {
+    left: -80px;
+    width: max(756px, calc(100% + 200px));
+    height: var(--photo-visible-height);
+  }
+
+  .service-banner__chevron {
+    display: none;
+  }
+
+  .service-banner__polygon-box {
+    position: absolute;
+    top: calc(var(--photo-visible-height) - 34.641px);
+    display: block;
+    width: 183px;
+    height: 69.282px;
+  }
+
+  .service-banner__polygon-box--left {
+    left: -1px;
+  }
+
+  .service-banner__polygon-box--right {
+    right: 0;
+  }
+
+  .service-banner__polygon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 69.282px;
+    height: 183px;
+    max-width: none;
+  }
+
+  .service-banner__polygon--left {
+    transform: translate(-50%, -50%) rotate(-90deg) scaleY(-1);
+  }
+
+  .service-banner__polygon--right {
+    transform: translate(-50%, -50%) rotate(-90deg);
+  }
+
+  .service-banner__label {
+    top: calc(var(--photo-visible-height) + 50px);
+    left: 21px;
+    font-size: 18px;
+  }
+
+  .service-banner__title {
+    top: calc(var(--photo-visible-height) + 87px);
+    left: 21px;
+    display: block;
+    height: auto;
+  }
+
+  .service-banner__title-main,
+  .service-banner__title-detail {
+    display: block;
+  }
+
+  .service-banner__title-main {
+    font-size: 34px;
+    line-height: 44px;
+  }
+
+  .service-banner__title-detail {
+    top: 0;
+    font-size: 28px;
+    line-height: 36px;
+  }
+}
+
+@media (max-width: 576px) {
+  .service-banner {
+    --photo-visible-height: 225px;
+    width: calc(100% - 40px);
+    height: 457px;
+    margin-top: 60px;
+    margin-left: 20px;
+  }
+
+  .service-banner__mobile-break {
+    display: block;
+  }
+}
+
+@media (max-width: 350px) {
+  .service-banner__label {
+    font-size: 15px;
+  }
+
+  .service-banner__title-main {
+    font-size: 30px;
+  }
+
+  .service-banner__title-detail {
+    font-size: 24px;
+  }
+}

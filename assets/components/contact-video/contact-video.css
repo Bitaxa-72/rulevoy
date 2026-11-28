@@ -1,0 +1,117 @@
+.contact-video {
+  width: min(1660px, calc(100vw - 48px));
+  margin: 120px 0 180px max(24px, calc((100vw - 1660px) / 2));
+}
+
+.contact-video__heading {
+  margin: 0 0 40px;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 47px;
+  text-transform: uppercase;
+}
+
+.contact-video__frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1660 / 651;
+  padding: 8px;
+  border-radius: 20px;
+  background: #ffffff;
+}
+
+.contact-video__poster {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.contact-video__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.contact-video__play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 122px;
+  height: 122px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  transform: translate(-50%, -50%);
+}
+
+.contact-video__play-icon {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+}
+
+.contact-video__play-icon--hover {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--hover-transition);
+}
+
+.contact-video__play:hover .contact-video__play-icon--hover {
+  opacity: 1;
+}
+
+.contact-video__play:focus-visible .contact-video__play-icon--hover {
+  opacity: 1;
+}
+
+.contact-video__play:focus-visible {
+  outline: 3px solid #123b63;
+  outline-offset: 3px;
+}
+
+.contact-video__notice {
+  position: absolute;
+  right: 24px;
+  bottom: 24px;
+  margin: 0;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #123b63;
+  color: #ffffff;
+  font-size: 16px;
+}
+
+@media (max-width: 576px) {
+  .contact-video {
+    width: calc(100vw - 40px);
+    margin: 60px 0 120px 20px;
+  }
+
+  .contact-video__heading {
+    max-width: 300px;
+    margin-bottom: 26px;
+    font-size: 30px;
+    line-height: 39px;
+  }
+
+  .contact-video__frame {
+    aspect-ratio: 362 / 249;
+  }
+
+  .contact-video__play {
+    width: 60px;
+    height: 60px;
+  }
+
+  .contact-video__notice {
+    right: 12px;
+    bottom: 12px;
+    font-size: 14px;
+  }
+}

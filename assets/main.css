@@ -1,0 +1,118 @@
+@import url('@fontsource/ibm-plex-sans/300.css');
+@import url('@fontsource/ibm-plex-sans/400.css');
+@import url('@fontsource/ibm-plex-sans/500.css');
+@import url('@fontsource/ibm-plex-sans/600.css');
+@import url('@fontsource/ibm-plex-sans/700.css');
+@import url('@fontsource/inter/400.css');
+@import url('@fontsource/manrope/400.css');
+@import url('./components/header/header.css');
+@import url('./components/menu/menu.css');
+@import url('./components/mobile-menu/mobile-menu.css');
+@import url('./components/hero/hero.css');
+@import url('./components/promo-banner/promo-banner.css');
+@import url('./components/services/services.css');
+@import url('./components/about/about.css');
+@import url('./components/breadcrumbs/breadcrumbs.css');
+@import url('./components/service-page/service-page.css');
+@import url('./components/sitemap/sitemap.css');
+@import url('./components/service-cards/service-cards.css');
+@import url('./components/service-description/service-description.css');
+@import url('./components/guarantees-description/guarantees-description.css');
+@import url('./components/guarantees-terms/guarantees-terms.css');
+@import url('./components/guarantees-exclusions/guarantees-exclusions.css');
+@import url('./components/guarantees-claims/guarantees-claims.css');
+@import url('./components/completed-works/completed-works.css');
+@import url('./components/faq/faq.css');
+@import url('./components/offers/offers.css');
+@import url('./components/blog/blog.css');
+@import url('./components/article/article.css');
+@import url('./components/article/article-related.css');
+@import url('./components/about-service/about-service.css');
+@import url('./components/certificates/certificates.css');
+@import url('./components/equipment/equipment.css');
+@import url('./components/multimedia-gallery/multimedia-gallery.css');
+@import url('./components/service-banner/service-banner.css');
+@import url('./components/vacancies/vacancies.css');
+@import url('./components/vacancy-detail/vacancy-detail.css');
+@import url('./components/service-review/service-review.css');
+@import url('./components/repair-booking/repair-booking.css');
+@import url('./components/video-reviews/video-reviews.css');
+@import url('./components/customer-reviews/customer-reviews.css');
+@import url('./components/contacts/contacts.css');
+@import url('./components/contact-video/contact-video.css');
+@import url('./components/footer/footer.css');
+@import url('./components/site-search/site-search.css');
+@import url('./components/request-modal/request-modal.css');
+
+:root {
+  --hover-duration: 180ms;
+  --hover-transition: var(--hover-duration) ease;
+  --outlined-hover-background: rgba(18, 59, 99, 0.1);
+  font-family: 'IBM Plex Sans', Arial, Helvetica, sans-serif;
+  color: #000000;
+  background: #f5f6f8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f6f8;
+}
+
+.page--menu-open {
+  overflow: hidden;
+}
+
+.page--dialog-open {
+  overflow: hidden;
+  padding-right: var(--dialog-scrollbar-width, 0px);
+}
+
+body,
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+  transition: color var(--hover-transition), background-color var(--hover-transition), border-color var(--hover-transition);
+}
+
+.file-upload {
+  color: #ffffff;
+  cursor: pointer;
+  transition: color var(--hover-transition);
+}
+
+.file-upload:hover {
+  color: #c6e131;
+}
+
+@media (max-width: 1200px) {
+  html {
+    scroll-padding-top: 82px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --hover-duration: 0ms;
+  }
+}

@@ -1,0 +1,249 @@
+.service-cards {
+  --visible-cards: 4;
+  --card-gap: 20px;
+  width: min(1660px, calc(100% - 48px));
+  margin: 40px 0 120px max(24px, calc((100vw - 1660px) / 2));
+}
+
+.service-cards__viewport {
+  overflow: hidden;
+  touch-action: pan-y;
+}
+
+.service-cards__track {
+  display: flex;
+}
+
+.service-cards__card {
+  width: calc((100% - (var(--visible-cards) - 1) * var(--card-gap)) / var(--visible-cards));
+  flex: none;
+}
+
+.service-cards__photo {
+  position: relative;
+  height: 276px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.service-cards__image {
+  position: absolute;
+  max-width: none;
+  object-fit: cover;
+}
+
+.service-cards__image--oil-base,
+.service-cards__image--alignment {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.service-cards__image--oil-overlay {
+  top: 0;
+  left: -58.87%;
+  width: 158.97%;
+  height: 100%;
+}
+
+.service-cards__image--pads {
+  top: -38.15%;
+  left: 0;
+  width: 100%;
+  height: 144.93%;
+}
+
+.service-cards__image--discs {
+  top: -39.58%;
+  left: 0;
+  width: 100%;
+  height: 144.93%;
+}
+
+.service-cards__details {
+  display: flex;
+  height: 72px;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 20px;
+}
+
+.service-cards__title {
+  align-self: flex-start;
+  max-width: 250px;
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 26px;
+}
+
+.service-cards__title-line {
+  display: block;
+}
+
+.service-cards__price {
+  flex: none;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 26px;
+  white-space: nowrap;
+}
+
+.service-cards__action {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 57px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 26px;
+  padding: 0 52px 0 0;
+  border: 0;
+  border-radius: 10px;
+  background: #c74500;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.service-cards__action-label {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 21px;
+  white-space: nowrap;
+}
+
+.service-cards__action-icon {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  display: grid;
+  width: 47px;
+  height: 47px;
+  place-items: center;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.service-cards__action-icon img {
+  width: 20px;
+  height: 20px;
+}
+
+.service-cards__controls {
+  display: none;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.service-cards__controls--visible {
+  display: flex;
+}
+
+.service-cards__previous,
+.service-cards__next {
+  display: grid;
+  width: 47px;
+  height: 47px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid #123b63;
+  border-radius: 8px;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.service-cards__arrow {
+  width: 20px;
+  height: 20px;
+  max-width: none;
+  transition: filter var(--hover-transition);
+}
+
+.service-cards__arrow--previous {
+  transform: rotate(135deg) scaleY(-1);
+}
+
+.service-cards__arrow--next {
+  transform: rotate(45deg);
+}
+
+.service-cards__previous:focus-visible,
+.service-cards__next:focus-visible,
+.service-cards__action:focus-visible {
+  outline: 2px solid #c6e131;
+  outline-offset: 3px;
+}
+
+@media (hover: hover) {
+  .service-cards__action:hover {
+    background: #a13903;
+  }
+
+  .service-cards__previous:hover,
+  .service-cards__next:hover {
+    border-color: #123b63;
+    background: #123b63;
+  }
+
+  .service-cards__previous:hover .service-cards__arrow,
+  .service-cards__next:hover .service-cards__arrow {
+    filter: brightness(0) invert(1);
+  }
+}
+
+@media (max-width: 1449px) {
+  .service-cards {
+    --visible-cards: 3;
+  }
+}
+
+@media (max-width: 999px) {
+  .service-cards {
+    --visible-cards: 2;
+  }
+}
+
+@media (max-width: 699px) {
+  .service-cards {
+    --visible-cards: 1;
+  }
+}
+
+@media (max-width: 576px) {
+  .service-cards {
+    width: calc(100% - 40px);
+    margin: 26px 20px 60px;
+  }
+
+  .service-cards__details {
+    height: 68px;
+    padding-top: 16px;
+  }
+
+  .service-cards__title {
+    font-size: 20px;
+  }
+
+  .service-cards__action {
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 400px) {
+  .service-cards__details {
+    height: auto;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+  }
+
+  .service-cards__title {
+    max-width: none;
+  }
+
+  .service-cards__price {
+    align-self: flex-end;
+  }
+}
